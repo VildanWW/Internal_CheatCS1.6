@@ -85,6 +85,7 @@ namespace Gui {
 
 		ImGui::Spacing();
 	}
+	
 	void EndCard() {
 		ImGui::EndChild();
 		ImGui::PopStyleVar(2);

@@ -8,9 +8,6 @@
 #include "MiscConfig.h"
 
 namespace Core {
-
-	void RequestShutdown();
-
 	namespace Settings {
 
 		struct ConfigSettings {

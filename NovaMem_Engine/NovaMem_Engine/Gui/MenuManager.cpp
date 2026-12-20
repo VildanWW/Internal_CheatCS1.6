@@ -7,6 +7,7 @@
 #include "Theme.h"
 #include "IconsFontAwesome5.h"
 #include "GuiAssets.h"
+#include "LifeCycleManager.h"
 
 namespace Gui {
 	namespace Menu {
@@ -130,7 +131,7 @@ namespace Gui {
             
             if (ImGui::Button(ICON_FA_TIMES, xButtonSize)) {
                 Core::Settings::configSettings.menuOpen = false;
-                Core::RequestShutdown();
+                Core::LifeCycleManager::RequestShutdown();
             }
 
             ImGui::PopStyleColor();
