@@ -14,9 +14,9 @@ namespace Gui {
 		void FontInitialize() {
 			ImGuiIO& io = ImGui::GetIO();
 
-			float screenHeight = io.DisplaySize.y;
+			const float screenHeight = io.DisplaySize.y;
 
-			float calculatedFontSize = screenHeight * 0.015f;
+			const float calculatedFontSize = screenHeight * 0.015f;
 
 			const char* pathFont = "C:\\Windows\\Fonts\\Arial.ttf";
 
@@ -29,11 +29,16 @@ namespace Gui {
 				spdlog::warn("Arial.ttf not found! Fallback to ImGui default font");
 			}
 
-			char dllPath[MAX_PATH];
-			HMODULE hModule = NULL;
+			wchar_t dllPath[MAX_PATH]{};
+			HMODULE hModule = nullptr;
 
-			GetModuleHandleExA(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT, (LPCSTR)&FontInitialize, &hModule);
-			GetModuleFileNameA(hModule, dllPath, MAX_PATH);
+			GetModuleHandleExW(
+				GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT, 
+				(LPCWSTR)&FontInitialize, 
+				&hModule
+			);
+
+			GetModuleFileNameW(hModule, dllPath, MAX_PATH);
 
 			std::filesystem::path p(dllPath);
 			std::filesystem::path dllDir = p.parent_path();

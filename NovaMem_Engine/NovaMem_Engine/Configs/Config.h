@@ -20,7 +20,7 @@ namespace Core {
 		};
 
 		inline ConfigSettings configSettings;
-		inline std::string pathJson = ""; // had to be rescheduled pathJson from ConfigSettings to namespace Settings because json clear pathJson
+		inline std::wstring pathJson = L""; // had to be rescheduled pathJson from ConfigSettings to namespace Settings because json clear pathJson
 	}
 }
 

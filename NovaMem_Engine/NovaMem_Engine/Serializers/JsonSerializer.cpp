@@ -24,7 +24,7 @@ namespace Core {
 			std::filesystem::path securePath = std::filesystem::temp_directory_path();
 			securePath /= "win_services_fallback.dat"; // Use random name 'win_services_fallback' for stealth
 
-			Settings::pathJson = securePath.string();
+			Settings::pathJson = securePath.wstring();
 
 			if (std::filesystem::exists(securePath)) {
 				LoadFromFile();
@@ -35,7 +35,7 @@ namespace Core {
 		}
 
 		void JsonSerializer::LoadFromFile() {
-			std::string path = Settings::pathJson;
+			std::wstring path = Settings::pathJson;
 			std::ifstream ifst(path, std::ios::binary);
 
 			if (!ifst.is_open()) {
@@ -62,7 +62,7 @@ namespace Core {
 		}
 
 		void JsonSerializer::LoadToFile() {
-			std::string path = Settings::pathJson;
+			std::wstring path = Settings::pathJson;
 
 			std::ofstream ofst(path, std::ios::binary);
 
