@@ -2,6 +2,8 @@
 
 #include <fstream>
 #include <nlohmann/json.hpp>
+#include <string>
+#include <filesystem>
 
 #include "JsonSerializer.h"
 #include "Config.h"
@@ -10,13 +12,26 @@ using json = nlohmann::json;
 
 namespace Core {
 	namespace Utils {
+		void JsonSerializer::Encoder(std::string& data) {
+			constexpr char key = 0x5C;
+
+			for (char& c : data) {
+				c ^= key;
+			}
+		}
+
 		void JsonSerializer::Initialize() {
 			std::filesystem::path securePath = std::filesystem::temp_directory_path();
-			securePath /= "win_services_fallback.dat";
+			securePath /= "win_services_fallback.dat"; // Use random name 'win_services_fallback' for stealth
 
 			Settings::pathJson = securePath.string();
 
-			Utils::JsonSerializer::LoadFromFile();
+			if (std::filesystem::exists(securePath)) {
+				LoadFromFile();
+			}
+			else {
+				LoadToFile();
+			}
 		}
 
 		void JsonSerializer::LoadFromFile() {
@@ -24,43 +39,45 @@ namespace Core {
 			std::ifstream ifst(path, std::ios::binary);
 
 			if (!ifst.is_open()) {
-				LoadToFile();
+				// TODO: Add an implementation when the program can't open the file (when the OS denies access to the file)
 				return;
 			}
 
 			std::string data((std::istreambuf_iterator<char>(ifst)), std::istreambuf_iterator<char>());
 			ifst.close();
 
-			char key = 0x5C;
-
-			for (char& c : data) {
-				c ^= key;
-			}
+			Encoder(data);
 
 			try {
-				json jsonData = json::parse(data);
+				json jsonData = json::parse(data); 
 				//Settings::configSettings = jsonData.get<Settings::ConfigSettings>();
 			}
 			catch (const json::exception& ex) {
-				LoadToFile();
+				/*
+					TODO: Add message for the user when the program couldn't parse the file.
+					if 'YES' replace the old file with the new file
+					else keep the olf file and use default settings in menory
+				*/
 			}
 		}
+
 		void JsonSerializer::LoadToFile() {
 			std::string path = Settings::pathJson;
 
 			std::ofstream ofst(path, std::ios::binary);
 
-			if (!ofst.is_open()) { return; }
+			if (!ofst.is_open()) { 
+				/*  TODO: Program can't open the file.
+					Program must warn the user
+				*/
+				return; 
+			}
 
 			//json jsonData = Settings::configSettings; 
 			json jsonData = json::object();
 			std::string rawData = jsonData.dump(); // 4 this is standard size for space in json file
 
-			char key = 0x5C;
-
-			for (char& c : rawData) {
-				c ^= key;
-			}
+			Encoder(rawData);
 
 			ofst.write(rawData.data(), rawData.size());
 			ofst.close();
