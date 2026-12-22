@@ -1,12 +1,13 @@
 ﻿#include "pch.h"
 
 #include <string>
-#include <vector>
 
-#include "IconsFontAwesome5.h"
-#include "Visuals.h"
-#include "Theme.h"
 #include "imgui.h"
+
+#include "Gui/Tabs/Visuals.h"
+
+#include "Gui/IconsFontAwesome5.h"
+#include "Gui/Theme.h"
 
 namespace Gui {
 	namespace Menu {
@@ -16,7 +17,7 @@ namespace Gui {
 			return "Visuals";
 		}
 
-		const char* Visuals::GetItem() const {
+		const char* Visuals::GetItem() const noexcept {
 			return ICON_FA_EYE;
 		}
 

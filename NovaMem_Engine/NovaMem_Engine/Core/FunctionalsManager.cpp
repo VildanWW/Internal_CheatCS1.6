@@ -3,11 +3,12 @@
 #include <memory>
 #include <vector>
 
-#include "FunctionalsManager.h"
-#include "BaseFunctional.h"
-#include "Bhop.h"
-#include "AntiFlash.h"
-#include "AntiSmoke.h"
+#include "Core/FunctionalsManager.h"
+#include "Core/BaseFunctional.h"
+
+#include "Features/Bhop.h"
+#include "Features/AntiFlash.h"
+#include "Features/AntiSmoke.h"
 
 namespace Core {
 	namespace Functionals {

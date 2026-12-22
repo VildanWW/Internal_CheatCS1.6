@@ -3,10 +3,12 @@
 #include <string>
 #include <vector>
 
-#include "IconsFontAwesome5.h"
-#include "Combat.h"
 #include "imgui.h"
-#include "Theme.h"
+
+#include "Gui/Tabs/Combat.h"
+
+#include "Gui/IconsFontAwesome5.h"
+#include "Gui/Theme.h"
 
 namespace Gui {
 	namespace Menu {
@@ -18,7 +20,7 @@ namespace Gui {
 			return "Combat";
 		}
 
-        const char* Combat::GetItem() const {
+        const char* Combat::GetItem() const noexcept {
             return ICON_FA_CROSSHAIRS;
         }
 

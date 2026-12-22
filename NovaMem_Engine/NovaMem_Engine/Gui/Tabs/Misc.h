@@ -2,16 +2,16 @@
 
 #include <string>
 
-#include "Gui.h"
+#include "Gui/Gui.h"
 
 namespace Gui {
 	namespace Menu {
-		class Combat : public Menu {
+		class Misc : public Menu {
 		public:
-			Combat();
+			Misc();
 
 			virtual std::string GetName() const override;
-			virtual const char* GetItem() const override;
+			virtual const char* GetItem() const noexcept override;
 
 			virtual void Draw() override;
 		};

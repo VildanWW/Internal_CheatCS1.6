@@ -1,11 +1,13 @@
 ﻿#pragma once
 
 #include <string>
+
 #include <nlohmann/json.hpp>
-#include "VisualsConfig.h"
-#include "CombatConfig.h"
-#include "MovementConfig.h"
-#include "MiscConfig.h"
+
+#include "Configs/VisualsConfig.h"
+#include "Configs/CombatConfig.h"
+#include "Configs/MovementConfig.h"
+#include "Configs/MiscConfig.h"
 
 namespace Core {
 	namespace Settings {

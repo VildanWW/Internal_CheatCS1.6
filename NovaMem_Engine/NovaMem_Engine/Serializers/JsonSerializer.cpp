@@ -1,19 +1,21 @@
 ﻿#include "pch.h"
 
 #include <fstream>
-#include <nlohmann/json.hpp>
 #include <string>
 #include <filesystem>
 
-#include "JsonSerializer.h"
-#include "Config.h"
+#include <nlohmann/json.hpp>
+
+#include "Serializers/JsonSerializer.h"
+
+#include "Configs/Config.h"
 
 using json = nlohmann::json;
 
 namespace Core {
 	namespace Utils {
 		void JsonSerializer::Encoder(std::string& data) {
-			constexpr char key = 0x5C;
+			constexpr uint8_t key = 0x5C;
 
 			for (char& c : data) {
 				c ^= key;

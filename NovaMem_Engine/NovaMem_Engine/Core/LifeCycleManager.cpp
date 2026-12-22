@@ -2,15 +2,18 @@
 
 #include <mutex>
 #include <condition_variable>
-#include <spdlog/sinks/msvc_sink.h>
-#include <spdlog/spdlog.h>
 
-#include "LifeCycleManager.h"
-#include "JsonSerializer.h"
 #include "MinHook.h"
-#include "Offsets.h"
-#include "Hooks.h"
-#include "FunctionalsManager.h"
+
+#include "spdlog/sinks/msvc_sink.h"
+#include "spdlog/spdlog.h"
+
+#include "Core/LifeCycleManager.h"
+#include "Core/Offsets.h"
+#include "Core/Hooks.h"
+#include "Core/FunctionalsManager.h"
+
+#include "Serializers/JsonSerializer.h"
 
 namespace Core {
 	void LifeCycleManager::RequestShutdown() {

@@ -1,7 +1,10 @@
 ﻿#include "pch.h"
-#include "AntiFlash.h"
-#include "Config.h"
-#include "EventBus.h"
+
+#include "Features/AntiFlash.h"
+
+#include "Configs/Config.h"
+
+#include "Core/EventBus.h"
 
 namespace Core {
 	namespace Functionals {

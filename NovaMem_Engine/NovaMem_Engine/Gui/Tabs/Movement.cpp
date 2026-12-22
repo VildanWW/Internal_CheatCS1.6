@@ -1,14 +1,17 @@
 ﻿#include "pch.h"
 
 #include <string>
-#include <imgui.h>
 #include <vector>
 
-#include "IconsFontAwesome5.h"
-#include "Movement.h"
-#include "Theme.h"
-#include "Config.h"
-#include "Widgets.h"
+#include "imgui.h"
+
+#include "Gui/Tabs/Movement.h"
+
+#include "Gui/IconsFontAwesome5.h"
+#include "Gui/Theme.h"
+#include "Gui/Widgets.h"
+
+#include "Configs/Config.h"
 
 namespace Gui {
 	namespace Menu {
@@ -20,7 +23,7 @@ namespace Gui {
 			return "Movement";
 		}
 
-		const char* Movement::GetItem() const {
+		const char* Movement::GetItem() const noexcept {
 			return ICON_FA_BOLT;
 		}
 

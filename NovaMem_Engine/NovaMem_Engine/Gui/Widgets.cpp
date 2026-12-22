@@ -1,8 +1,9 @@
 ﻿#include "pch.h"
 
-#include "Widgets.h"
 #include "imgui.h"
-#include "Theme.h"
+
+#include "Gui/Widgets.h"
+#include "Gui/Theme.h"
 
 namespace Gui {
 	bool FeatureToggle(const TabInfo& tabInfo) {

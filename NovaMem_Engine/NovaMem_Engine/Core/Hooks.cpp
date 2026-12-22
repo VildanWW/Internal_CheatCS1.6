@@ -1,17 +1,22 @@
 ﻿#include "pch.h"
 
-#include <imgui_impl_opengl2.h>
-#include <imgui_impl_win32.h>
 #include <Windows.h>
 
+#include "imgui_impl_opengl2.h"
+#include "imgui_impl_win32.h"
+
 #include "imgui.h"
-#include "Hooks.h"
-#include "Offsets.h"
 #include "MinHook.h"
-#include "EventBus.h"
-#include "MenuManager.h"
-#include "Config.h"
-#include "FontSerializer.h"
+
+#include "Core/Hooks.h"
+#include "Core/Offsets.h"
+#include "Core/EventBus.h"
+
+#include "Gui/MenuManager.h"
+
+#include "Configs/Config.h"
+
+#include "Serializers/FontSerializer.h"
 
 extern IMGUI_IMPL_API LRESULT ImGui_ImplWin32_WndProcHandler(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam);
 

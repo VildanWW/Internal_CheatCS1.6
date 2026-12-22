@@ -1,12 +1,14 @@
 ﻿#pragma once
+
 #include <string>
 #include <vector>
+#include <cstddef>
 
 namespace Gui {
 	namespace Menu {
 		class Menu {
 		protected:
-			int currentTab = 0;
+			size_t currentTab = 0;
 
 			std::vector<std::string> subTabs;
 		public:
@@ -15,7 +17,7 @@ namespace Gui {
 
 			virtual void Draw() = 0;
 			virtual std::string GetName() const = 0;
-			virtual const char* GetItem() const = 0;
+			virtual const char* GetItem() const noexcept = 0;
 
 			Menu(const Menu&) = delete;
 			Menu& operator=(const Menu&) = delete;

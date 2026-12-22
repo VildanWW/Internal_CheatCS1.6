@@ -1,6 +1,6 @@
 ﻿#pragma once
 
-#include "ConfigTypes.h"
+#include "Configs/ConfigTypes.h"
 
 namespace Core {
 	namespace Settings {

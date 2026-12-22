@@ -1,10 +1,12 @@
 ﻿#include "pch.h"
 
-#include <gl/GL.h>
+#include "gl/GL.h"
 
-#include "AntiSmoke.h"
-#include "Config.h"
-#include "EventBus.h"
+#include "Features/AntiSmoke.h"
+
+#include "Core/EventBus.h"
+
+#include "Configs/Config.h"
 
 namespace Core {
 	namespace Functionals {

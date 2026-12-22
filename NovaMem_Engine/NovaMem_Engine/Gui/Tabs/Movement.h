@@ -1,18 +1,19 @@
 ﻿#pragma once
+
 #include <string>
 
-#include "Gui.h"
+#include "Gui/Gui.h"
 
 namespace Gui {
 	namespace Menu {
-		class Misc : public Menu {
+		class Movement : public Menu {
 		public:
-			Misc();
+			Movement();
 
 			virtual std::string GetName() const override;
-			virtual const char* GetItem() const override;
-
+			virtual const char* GetItem() const noexcept override;
 			virtual void Draw() override;
 		};
 	}
 }
+

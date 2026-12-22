@@ -1,13 +1,17 @@
 ﻿#include "pch.h"
 
-#include "MenuManager.h"
 #include "ImGui.h"
-#include "Tabs.h"
-#include "Config.h"
-#include "Theme.h"
-#include "IconsFontAwesome5.h"
-#include "GuiAssets.h"
-#include "LifeCycleManager.h"
+
+#include "Gui/MenuManager.h"
+#include "Gui/Tabs.h"
+#include "Gui/Theme.h"
+#include "Gui/IconsFontAwesome5.h"
+#include "Gui/GuiAssets.h"
+#include "Gui/Gui.h"
+
+#include "Core/LifeCycleManager.h"
+
+#include "Configs/Config.h"
 
 namespace Gui {
 	namespace Menu {

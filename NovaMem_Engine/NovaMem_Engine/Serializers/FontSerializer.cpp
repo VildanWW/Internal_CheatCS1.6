@@ -1,13 +1,16 @@
 ﻿#include "pch.h"
 
 #include <filesystem>
-#include <spdlog/spdlog.h> 
 #include <Windows.h>
 
-#include "FontSerializer.h"
+#include "spdlog/spdlog.h" 
+
 #include "imgui.h"
-#include "IconsFontAwesome5.h"
-#include "GuiAssets.h"
+
+#include "Serializers/FontSerializer.h"
+
+#include "Gui/IconsFontAwesome5.h"
+#include "Gui/GuiAssets.h"
 
 namespace Gui {
 	namespace Fonts {

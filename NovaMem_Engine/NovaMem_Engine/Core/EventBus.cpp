@@ -2,7 +2,7 @@
 
 #include <unordered_map>
 
-#include "EventBus.h"
+#include "Core/EventBus.h"
 
 namespace Core {
     namespace Events {

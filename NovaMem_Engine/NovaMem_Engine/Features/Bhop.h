@@ -1,6 +1,7 @@
 ﻿#pragma once
-#include "BaseFunctional.h"
-#include "EventBus.h"
+
+#include "Core/BaseFunctional.h"
+#include "Core/EventBus.h"
 
 namespace Core {
 	namespace Functionals {

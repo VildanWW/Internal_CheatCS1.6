@@ -1,6 +1,6 @@
 ﻿#pragma once
 
-#include "Combat.h"
-#include "Movement.h"
-#include "Visuals.h"
-#include "Misc.h"
+#include "Gui/Tabs/Combat.h"
+#include "Gui/Tabs/Movement.h"
+#include "Gui/Tabs/Visuals.h"
+#include "Gui/Tabs/Misc.h"

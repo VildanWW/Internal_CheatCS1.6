@@ -2,10 +2,12 @@
 
 #include <Windows.h>
 
-#include "Bhop.h"
-#include "Offsets.h"
-#include "Config.h"
-#include "EventBus.h"
+#include "Features/Bhop.h"
+
+#include "Core/Offsets.h"
+#include "Core/EventBus.h"
+
+#include "Configs/Config.h"
 
 namespace Core {
     namespace Functionals {

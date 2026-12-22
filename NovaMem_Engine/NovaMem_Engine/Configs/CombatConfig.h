@@ -3,7 +3,7 @@
 #include <array>
 #include <cstdint>
 
-#include "ConfigTypes.h"
+#include "Configs/ConfigTypes.h"
 
 namespace Core {
 	namespace Settings {

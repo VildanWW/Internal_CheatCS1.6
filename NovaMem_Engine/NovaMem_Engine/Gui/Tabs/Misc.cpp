@@ -3,10 +3,12 @@
 #include <string>
 #include <vector>
 
-#include "IconsFontAwesome5.h"
-#include "Misc.h"
-#include "Theme.h"
 #include "imgui.h"
+
+#include "Gui/Tabs/Misc.h"
+
+#include "Gui/IconsFontAwesome5.h"
+#include "Gui/Theme.h"
 
 namespace Gui {
 	namespace Menu {
@@ -16,7 +18,7 @@ namespace Gui {
 			return "Misc";
 		}
 
-		const char* Misc::GetItem() const {
+		const char* Misc::GetItem() const noexcept {
 			return ICON_FA_BOX_OPEN;
 		}
 

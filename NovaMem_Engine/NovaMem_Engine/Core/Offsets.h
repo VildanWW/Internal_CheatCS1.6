@@ -2,7 +2,7 @@
 
 #include <cstdint>
 
-#include "Hotkeys.h"
+#include "Core/Hotkeys.h"
 
 namespace Core {
 	namespace Offsets {

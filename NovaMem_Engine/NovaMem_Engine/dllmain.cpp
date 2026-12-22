@@ -1,8 +1,9 @@
 ﻿// dllmain.cpp : Определяет точку входа для приложения DLL.
 #include "pch.h"
 
-#include <LifeCycleManager.h>
 #include <Windows.h>
+
+#include "Core/LifeCycleManager.h"
 
 DWORD WINAPI MainThread(LPVOID lpParam) { 
     Core::LifeCycleManager::Initialize(lpParam);
