@@ -4,7 +4,7 @@
 
 #include "Features/Bhop.h"
 
-#include "Core/Offsets.h"
+#include "Core/Memory/Offsets.h"
 #include "Core/EventBus.h"
 
 #include "Configs/Config.h"

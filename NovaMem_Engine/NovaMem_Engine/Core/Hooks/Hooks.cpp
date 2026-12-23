@@ -8,8 +8,8 @@
 #include "imgui.h"
 #include "MinHook.h"
 
-#include "Core/Hooks.h"
-#include "Core/Offsets.h"
+#include "Core/Hooks/Hooks.h"
+#include "Core/Memory/Offsets.h"
 #include "Core/EventBus.h"
 
 #include "Gui/MenuManager.h"

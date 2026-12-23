@@ -9,8 +9,8 @@
 
 #include "Serializers/FontSerializer.h"
 
-#include "Gui/IconsFontAwesome5.h"
-#include "Gui/GuiAssets.h"
+#include "Gui/Assets/IconsFontAwesome5.h"
+#include "Gui/Assets/GuiAssets.h"
 
 namespace Gui {
 	namespace Fonts {

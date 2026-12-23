@@ -9,8 +9,8 @@
 #include "spdlog/spdlog.h"
 
 #include "Core/LifeCycleManager.h"
-#include "Core/Offsets.h"
-#include "Core/Hooks.h"
+#include "Core/Memory/Offsets.h"
+#include "Core/Hooks/Hooks.h"
 #include "Core/FunctionalsManager.h"
 
 #include "Serializers/JsonSerializer.h"

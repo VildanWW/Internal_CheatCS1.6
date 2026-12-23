@@ -5,8 +5,8 @@
 #include "Gui/MenuManager.h"
 #include "Gui/Tabs.h"
 #include "Gui/Theme.h"
-#include "Gui/IconsFontAwesome5.h"
-#include "Gui/GuiAssets.h"
+#include "Gui/Assets/IconsFontAwesome5.h"
+#include "Gui/Assets/GuiAssets.h"
 #include "Gui/Gui.h"
 
 #include "Core/LifeCycleManager.h"

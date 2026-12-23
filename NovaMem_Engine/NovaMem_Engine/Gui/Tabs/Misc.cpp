@@ -7,7 +7,7 @@
 
 #include "Gui/Tabs/Misc.h"
 
-#include "Gui/IconsFontAwesome5.h"
+#include "Gui/Assets/IconsFontAwesome5.h"
 #include "Gui/Theme.h"
 
 namespace Gui {

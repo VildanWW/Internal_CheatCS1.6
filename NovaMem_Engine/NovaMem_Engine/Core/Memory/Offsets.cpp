@@ -3,7 +3,7 @@
 #include <Windows.h>
 #include <cstdint>
 
-#include "Core/Offsets.h"
+#include "Core/Memory/Offsets.h"
 
 namespace Core {
 	namespace Offsets {

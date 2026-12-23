@@ -2,7 +2,7 @@
 
 #include "imgui.h"
 
-#include "Gui/Widgets.h"
+#include "Gui/Components/Widgets.h"
 #include "Gui/Theme.h"
 
 namespace Gui {

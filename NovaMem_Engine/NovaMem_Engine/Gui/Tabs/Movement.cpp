@@ -7,9 +7,9 @@
 
 #include "Gui/Tabs/Movement.h"
 
-#include "Gui/IconsFontAwesome5.h"
+#include "Gui/Assets/IconsFontAwesome5.h"
 #include "Gui/Theme.h"
-#include "Gui/Widgets.h"
+#include "Gui/Components/Widgets.h"
 
 #include "Configs/Config.h"
 

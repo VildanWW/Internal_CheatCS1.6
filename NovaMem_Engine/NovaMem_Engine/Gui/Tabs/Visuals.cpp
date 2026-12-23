@@ -6,7 +6,7 @@
 
 #include "Gui/Tabs/Visuals.h"
 
-#include "Gui/IconsFontAwesome5.h"
+#include "Gui/Assets/IconsFontAwesome5.h"
 #include "Gui/Theme.h"
 
 namespace Gui {

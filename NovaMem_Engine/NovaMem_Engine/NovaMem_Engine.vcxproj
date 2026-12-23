@@ -159,9 +159,10 @@
     <ClInclude Include="Core\BaseFunctional.h" />
     <ClInclude Include="Core\EventBus.h" />
     <ClInclude Include="Core\FunctionalsManager.h" />
-    <ClInclude Include="Core\Hooks.h" />
+    <ClInclude Include="Core\Hooks\Hooks.h" />
     <ClInclude Include="Core\Hotkeys.h" />
-    <ClInclude Include="Core\Offsets.h" />
+    <ClInclude Include="Core\Memory\Offsets.h" />
+    <ClInclude Include="Core\Memory\Signatures.h" />
     <ClInclude Include="Features\AntiFlash.h" />
     <ClInclude Include="Features\AntiSmoke.h" />
     <ClInclude Include="Features\Bhop.h" />
@@ -171,12 +172,12 @@
     <ClInclude Include="Gui\Tabs\Visuals.h" />
     <ClInclude Include="framework.h" />
     <ClInclude Include="Gui\Gui.h" />
-    <ClInclude Include="Gui\GuiAssets.h" />
-    <ClInclude Include="Gui\IconsFontAwesome5.h" />
+    <ClInclude Include="Gui\Assets\GuiAssets.h" />
+    <ClInclude Include="Gui\Assets\IconsFontAwesome5.h" />
     <ClInclude Include="Gui\MenuManager.h" />
     <ClInclude Include="Gui\Tabs.h" />
     <ClInclude Include="Gui\Theme.h" />
-    <ClInclude Include="Gui\Widgets.h" />
+    <ClInclude Include="Gui\Components\Widgets.h" />
     <ClInclude Include="ImGui\imconfig.h" />
     <ClInclude Include="ImGui\imgui.h" />
     <ClInclude Include="ImGui\imgui_impl_opengl2.h" />
@@ -193,8 +194,8 @@
   <ItemGroup>
     <ClCompile Include="Core\EventBus.cpp" />
     <ClCompile Include="Core\FunctionalsManager.cpp" />
-    <ClCompile Include="Core\Hooks.cpp" />
-    <ClCompile Include="Core\Offsets.cpp" />
+    <ClCompile Include="Core\Hooks\Hooks.cpp" />
+    <ClCompile Include="Core\Memory\Offsets.cpp" />
     <ClCompile Include="dllmain.cpp" />
     <ClCompile Include="Features\AntiFlash.cpp" />
     <ClCompile Include="Features\AntiSmoke.cpp" />
@@ -204,7 +205,7 @@
     <ClCompile Include="Gui\Tabs\Movement.cpp" />
     <ClCompile Include="Gui\Tabs\Visuals.cpp" />
     <ClCompile Include="Gui\MenuManager.cpp" />
-    <ClCompile Include="Gui\Widgets.cpp" />
+    <ClCompile Include="Gui\Components\Widgets.cpp" />
     <ClCompile Include="ImGui\imgui.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">NotUsing</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">NotUsing</PrecompiledHeader>
