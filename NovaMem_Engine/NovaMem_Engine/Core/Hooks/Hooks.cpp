@@ -35,6 +35,10 @@ namespace Core {
 		void ShutDown() {
 			MH_DisableHook(MH_ALL_HOOKS);
 
+			if (gameHwnd && o_WndProc) {
+				SetWindowLongPtrA(gameHwnd, GWLP_WNDPROC, (LONG_PTR)o_WndProc);
+			}
+
 			Events::EventBus::moveList.clear();
 			Events::EventBus::screenList.clear();
 			Events::EventBus::glBeginList.clear();
@@ -127,6 +131,9 @@ namespace Core {
 
 			if (!imguiInit) {
 				gameHwnd = WindowFromDC(hdc);
+				
+				o_WndProc = (WNDPROC)SetWindowLongPtrA(gameHwnd, GWLP_WNDPROC, (LONG_PTR)hk_WndProc);
+				
 				ImGui::CreateContext();
 				ImGui::GetIO().IniFilename = nullptr;
 

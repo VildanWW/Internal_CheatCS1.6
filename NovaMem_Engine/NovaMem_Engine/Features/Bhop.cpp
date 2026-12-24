@@ -22,14 +22,14 @@ namespace Core {
         }
 
         unsigned int Bhop::HandleBhopMove(char param_1, unsigned int value) {
-            if (Offsets::airAddress == nullptr) return value;
+            //if (Offsets::airAddress == nullptr) return value;
 
-            if ((GetAsyncKeyState(Offsets::bhopKey) & 0x8000) && Settings::configSettings.movement.jumping.bunnyHop.running) {
-                if (*Offsets::airAddress == 0)
-                    value |= Offsets::jumpFlag;
-                else
-                    value &= ~Offsets::jumpFlag;
-            }
+            //if ((GetAsyncKeyState(Offsets::bhopKey) & 0x8000) && Settings::configSettings.movement.jumping.bunnyHop.running) {
+            //    if (*Offsets::airAddress == 0)
+            //        value |= Offsets::jumpFlag;
+            //    else
+            //        value &= ~Offsets::jumpFlag;
+            //}
             return value;
         }
     }

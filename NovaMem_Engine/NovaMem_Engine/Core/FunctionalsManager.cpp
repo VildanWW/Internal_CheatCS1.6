@@ -23,13 +23,13 @@ namespace Core {
         }
 
         void FunctionalsManager::StartWorking() {
-            for (int i = 0; i < functionals.size(); i++) {
+            for (size_t i = 0; i < functionals.size(); i++) {
                 functionals[i]->Initialize();
             }
         }
 
         void FunctionalsManager::Shutdown() {
-            for (int i = 0; i < functionals.size(); i++) {
+            for (size_t i = 0; i < functionals.size(); i++) {
                 functionals[i]->ShutDown();
             }
         }

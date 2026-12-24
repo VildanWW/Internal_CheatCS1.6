@@ -91,7 +91,7 @@ namespace Gui {
             float startPadding = windowSize.x * 0.01f;
             ImGui::SetCursorScreenPos(ImVec2(windowPos.x + startPadding + logoWidth + windowSize.x * 0.03f, buttonCenterY));
 
-            for (int i = 0; i < tabs.size(); i++) {
+            for (size_t i = 0; i < tabs.size(); i++) {
                 std::string nameTab = tabs[i]->GetName();
                 const char* itemTab = tabs[i]->GetItem();
                 float spacing = windowSize.x * 0.005f;

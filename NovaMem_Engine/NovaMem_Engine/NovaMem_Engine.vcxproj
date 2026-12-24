@@ -188,6 +188,7 @@
     <ClInclude Include="ImGui\imstb_truetype.h" />
     <ClInclude Include="Core\LifeCycleManager.h" />
     <ClInclude Include="pch.h" />
+    <ClInclude Include="SDK\Buttons.h" />
     <ClInclude Include="Serializers\FontSerializer.h" />
     <ClInclude Include="Serializers\JsonSerializer.h" />
   </ItemGroup>
