@@ -23,11 +23,12 @@ extern IMGUI_IMPL_API LRESULT ImGui_ImplWin32_WndProcHandler(HWND hWnd, UINT msg
 namespace Core {
 	namespace Hooks {
 		void Initialize() {
-			MH_CreateHook((LPVOID)Offsets::absoluteMoveAddress, &hk_MoveHandler, (LPVOID*)&o_MoveHandler);
-			MH_CreateHook((LPVOID)Offsets::absoluteScreenAddress, &hk_ScreenHandler, (LPVOID*)&o_ScreenHandler);
 			MH_CreateHook((LPVOID)Offsets::absoluteGlBeginAddress, &hk_GlBeginHandler, (LPVOID*)&o_GlBeginHandler);
 			MH_CreateHook((LPVOID)Offsets::absoluteGlVertex3F, &hk_GlVertex3F, (LPVOID*)&o_GlVertex3F);
 			MH_CreateHook((LPVOID)Offsets::absoluteWglSwapBuffers, &hk_WglSwapBuffers, (LPVOID*)&o_WglSwapBuffers);
+
+			MH_CreateHook((LPVOID)Offsets::absoluteMoveAddress, &hk_MoveHandler, (LPVOID*)&o_MoveHandler);
+			MH_CreateHook((LPVOID)Offsets::absoluteScreenAddress, &hk_ScreenHandler, (LPVOID*)&o_ScreenHandler);
 
 			MH_EnableHook(MH_ALL_HOOKS);
 		}
